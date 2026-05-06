@@ -1,0 +1,59 @@
+1. Core Modules
+Module 1: Preprocessing
+
+    [ ❤️] Applied at least 2 filtering techniques (e.g., Gaussian, Median).
+
+    [ ❤️] Included visual and numerical comparisons of the filters.
+
+    Module 2: Feature Detection
+
+    [❤️ ] Implemented Harris Corner Detector.
+
+    [❤️ ] Visualized detected corners on the images.
+
+    [ ❤️] Analyzed the effect of threshold tuning.
+
+    Module 3: Multi-Scale Analysis
+
+    [❤️ ] Implemented Gaussian/Laplacian Pyramids.
+
+    [❤️ ] Demonstrated scale-space analysis and multi-scale object detection.
+
+Module 4: Feature Extraction & Matching
+
+    [ ❤️] Implemented/used SIFT (or similar robust extractor).
+
+    [ ❤️] Matched keypoints between image pairs.
+
+    [❤️ ] Visualized the matches (drawn lines between keypoints).
+
+Module 5: Segmentation
+
+    [❤️ ] Segmented main objects/regions (using Thresholding, Region Growing, Watershed, or K-means).
+
+Module 6: Classification
+
+    [ ❤️ ] Trained a Naive Bayes or Boosting classifier.
+
+    [ ❤️ ] Successfully classified the segmented objects/regions.
+
+Module 7: Final Integration
+
+    [❤️ ] Combined all modules into a single, automated, working pipeline (stitching images into a panorama, then segmenting and classifying).
+
+2. Project Constraints
+Dataset:
+
+    [ ❤️] Used a public dataset or collected your own.
+
+    [ ❤️] Dataset contains a minimum of 200 images.
+
+Evaluation Metrics:
+
+    [  ❤️] Calculated Accuracy.
+
+    [ ❤️ ] Calculated Precision and Recall.
+
+    [ ] Calculated Intersection over Union (IoU) for segmentation.
+
+    [  ❤️] Calculated Matching Accuracy for the keypoint feature matching.
