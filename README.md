@@ -1,1 +1,0 @@
-"# panorama-and-object-detection" 
